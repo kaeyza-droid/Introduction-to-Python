@@ -1,6 +1,6 @@
 # ===============================
 # Program: Dasar-Dasar Python
-# Dibuat oleh: [Nama Anda]
+# Dibuat oleh: M Keyza Alfarizzi
 # ===============================
 
 # 1. OUTPUT DASAR
@@ -87,3 +87,4 @@ print("Nilai:", murid["nilai"])
 # ===============================
 # Akhir Program
 # ===============================
+
